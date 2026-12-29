@@ -146,15 +146,6 @@
       var msg = (waText.value || "").trim() || waT.fallback;
       window.open("https://wa.me/" + waNum + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
     });
-
-    var waSeen;
-    try { waSeen = sessionStorage.getItem("waSeen"); } catch (e) {}
-    if (!waSeen) {
-      window.setTimeout(function () {
-        if (!waw.classList.contains("is-open")) { waOpen(); }
-        try { sessionStorage.setItem("waSeen", "1"); } catch (e) {}
-      }, 3500);
-    }
   }
 
   /* ---- Lesefortschritts-Balken ---- */
@@ -206,6 +197,22 @@
         }
       }
     });
+  }
+
+  /* ---- Aktiver Abschnitt im Menü ---- */
+  if ("IntersectionObserver" in window) {
+    var navMap = {};
+    document.querySelectorAll('.nav-list li:not(.nav-cta) a[href^="#"]').forEach(function (a) {
+      var sec = document.getElementById(a.getAttribute("href").slice(1));
+      if (sec) { navMap[sec.id] = a; }
+    });
+    var navObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var a = navMap[en.target.id];
+        if (a) { a.classList.toggle("is-current", en.isIntersecting); }
+      });
+    }, { rootMargin: "-45% 0px -54% 0px" });
+    Object.keys(navMap).forEach(function (id) { navObs.observe(document.getElementById(id)); });
   }
 
   /* ---- Hinweis auf die bulgarische Version ---- */
