@@ -38,7 +38,7 @@
   }
 }
 </script>
-<link rel="stylesheet" href="neu.css?v=1">
+<link rel="stylesheet" href="neu.css?v=2">
 </head>
 <body>
 
@@ -546,11 +546,11 @@
 
     </div>
 
-    <div class="kontakt-map">
+    <div class="kontakt-map" data-karte="https://maps.google.com/maps?q=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau&amp;z=16&amp;hl=de&amp;output=embed">
       <a class="karte-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau" target="_blank" rel="noopener"><picture><source media="(max-width:760px)" srcset="karte-google-mobil.webp" width="520" height="400"><img class="karte-bild" src="karte-google.webp" width="1600" height="500" loading="lazy" alt="Kartenausschnitt aus Google Maps mit der Kanzlei am Schlossbergring 8a in Freiburg"></picture></a>
       <div class="karte-fuss wrap">
         <span>Kartenausschnitt aus Google Maps. Kartendaten © 2026 GeoBasis-DE/BKG (© 2009), Google</span>
-        <span class="karte-knoepfe"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau" target="_blank" rel="noopener">In Google Maps öffnen ↗</a></span>
+        <span class="karte-knoepfe"><button type="button" class="consent-open karte-live">Live-Karte anzeigen</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau" target="_blank" rel="noopener">In Google Maps öffnen ↗</a></span>
       </div>
     </div>
   </section>
@@ -574,6 +574,7 @@
     <nav class="footer-nav" aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
+      <button type="button" class="consent-open">Datenschutz-Einstellungen</button>
     </nav>
   </div>
 </footer>
@@ -618,5 +619,6 @@
 </div>
 
 <script src="script.js?v=8"></script>
+<script src="einwilligung.js?v=1"></script>
 </body>
 </html>

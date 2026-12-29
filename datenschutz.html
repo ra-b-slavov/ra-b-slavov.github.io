@@ -14,6 +14,7 @@
 <link rel="preload" href="fonts/spectral-600-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css?v=19">
+<link rel="stylesheet" href="neu.css?v=2">
 </head>
 <body>
 
@@ -74,18 +75,23 @@
       Weitere Informationen: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.
     </p>
 
-    <h2>3. Keine Cookies, kein Tracking</h2>
+    <h2>3. Cookies, Tracking und Ihre Einstellungen</h2>
     <p>
-      Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Dienste
-      und bindet keine externen Schriftarten, Karten oder Skripte von Drittanbietern ein.
-      Eine Einwilligung in nicht notwendige Datenverarbeitung ist daher nicht erforderlich.
+      Diese Website setzt selbst keine Cookies, verwendet keine Analyse- oder Tracking-Dienste
+      und bindet keine externen Schriftarten ein. Einwilligungspflichtig ist allein die
+      Live-Karte von Google Maps (siehe Ziffer 6). Sie wird erst geladen, wenn Sie zugestimmt haben.
     </p>
     <p>
-      Blenden Sie den Hinweis auf die bulgarische Sprachversion aus, wird dies im lokalen Speicher
-      Ihres Browsers (Local Storage) unter dem Namen „bgHintDismissed“ vermerkt, damit der Hinweis
-      nicht erneut erscheint. Der Eintrag enthält keine Angaben zu Ihrer Person, wird nicht an mich
-      übermittelt und bleibt bestehen, bis Sie die Browserdaten löschen. Rechtsgrundlage ist
+      Ihre Entscheidung wird im lokalen Speicher Ihres Browsers (Local Storage) unter dem Namen
+      „kartenEinwilligung“ abgelegt, damit Sie nicht bei jedem Besuch erneut gefragt werden.
+      Blenden Sie den Hinweis auf die bulgarische Sprachversion aus, wird auch das dort vermerkt
+      („bgHintDismissed“). Beide Einträge enthalten keine Angaben zu Ihrer Person, werden nicht an
+      mich übermittelt und bleiben bestehen, bis Sie die Browserdaten löschen. Rechtsgrundlage ist
       § 25 Abs. 2 Nr. 2 TDDDG.
+    </p>
+    <p>
+      Sie können Ihre Entscheidung jederzeit ändern oder widerrufen.
+      <button type="button" class="consent-open consent-inline">Datenschutz-Einstellungen öffnen</button>
     </p>
 
     <h2>4. Kontaktaufnahme</h2>
@@ -128,17 +134,32 @@
       <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Datenschutzhinweisen von Web3Forms</a>.
     </p>
 
-    <h2 id="karte">6. Lageplan und Link zu Google Maps</h2>
+    <h2 id="karte">6. Kartendarstellung (Google Maps)</h2>
     <p>
-      Der Lageplan im Kontaktbereich ist ein Bild, das auf dieser Website selbst gespeichert ist.
-      Er zeigt einen Kartenausschnitt aus Google Maps. Bei seiner Anzeige werden keine Daten
-      an Google übermittelt.
+      Ohne Ihre Zustimmung sehen Sie im Kontaktbereich nur ein Bild mit einem Kartenausschnitt aus
+      Google Maps. Es ist auf dieser Website selbst gespeichert, bei seiner Anzeige werden keine
+      Daten an Google übermittelt.
     </p>
     <p>
-      Klicken Sie auf den Lageplan oder auf „In Google Maps öffnen“, verlassen Sie diese Website
-      und rufen das Angebot von Google direkt auf. Erst dann werden Daten wie Ihre IP-Adresse an
-      Google übermittelt. Für die Verarbeitung dort ist die Google Ireland Limited, Gordon House,
-      Barrow Street, Dublin 4, Irland, verantwortlich. Einzelheiten finden Sie in der
+      Stimmen Sie zu, wird stattdessen die Live-Karte von Google Maps geladen. Anbieter ist die
+      Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Ihr Browser stellt dann
+      eine Verbindung zu Servern von Google her. Dabei werden insbesondere Ihre IP-Adresse, Datum und
+      Uhrzeit, die verweisende Website sowie Angaben zu Browser und Gerät übermittelt. Google
+      kann Cookies und ähnliche Technologien einsetzen und die Daten auch zu eigenen Zwecken
+      verarbeiten. Sind Sie bei Google angemeldet, kann der Aufruf Ihrem Konto zugeordnet werden. Auf
+      die weitere Verarbeitung und die Speicherdauer bei Google habe ich keinen Einfluss.
+    </p>
+    <p>
+      Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG.
+      Sie ist freiwillig und kann jederzeit mit Wirkung für die Zukunft über die
+      Datenschutz-Einstellungen am Ende jeder Seite widerrufen werden. Die Website ist auch ohne die
+      Live-Karte uneingeschränkt nutzbar.
+    </p>
+    <p>
+      Eine Übermittlung an die Google LLC in den USA ist möglich. Die Google LLC ist unter dem
+      EU-US Data Privacy Framework zertifiziert. Klicken Sie auf das Kartenbild oder auf
+      „In Google Maps öffnen“, verlassen Sie diese Website und rufen das Angebot von Google direkt
+      auf. Weitere Informationen finden Sie in der
       <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.
     </p>
 
@@ -177,9 +198,11 @@
     <nav class="footer-nav" aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
+      <button type="button" class="consent-open">Datenschutz-Einstellungen</button>
     </nav>
   </div>
 </footer>
 
+<script src="einwilligung.js?v=1"></script>
 </body>
 </html>

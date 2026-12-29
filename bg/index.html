@@ -38,7 +38,7 @@
   }
 }
 </script>
-<link rel="stylesheet" href="../neu.css?v=1">
+<link rel="stylesheet" href="../neu.css?v=2">
 </head>
 <body>
 
@@ -548,11 +548,11 @@
 
     </div>
 
-    <div class="kontakt-map">
+    <div class="kontakt-map" data-karte="https://maps.google.com/maps?q=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau&amp;z=16&amp;hl=bg&amp;output=embed">
       <a class="karte-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau" target="_blank" rel="noopener"><picture><source media="(max-width:760px)" srcset="../karte-google-mobil.webp" width="520" height="400"><img class="karte-bild" src="../karte-google.webp" width="1600" height="500" loading="lazy" alt="Извадка от Google Maps с кантората на Schlossbergring 8a във Фрайбург"></picture></a>
       <div class="karte-fuss wrap">
         <span>Извадка от Google Maps. Картови данни © 2026 GeoBasis-DE/BKG (© 2009), Google</span>
-        <span class="karte-knoepfe"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau" target="_blank" rel="noopener">Отвори в Google Maps ↗</a></span>
+        <span class="karte-knoepfe"><button type="button" class="consent-open karte-live">Покажи картата на живо</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Rechtsanwalt+Boyan+Slavov%2C+Schlossbergring+8a%2C+79098+Freiburg+im+Breisgau" target="_blank" rel="noopener">Отвори в Google Maps ↗</a></span>
       </div>
     </div>
   </section>
@@ -576,6 +576,7 @@
     <nav class="footer-nav" aria-label="Правна информация">
       <a href="impressum.html">Правна информация</a>
       <a href="datenschutz.html">Поверителност на данните</a>
+      <button type="button" class="consent-open">Настройки за поверителност</button>
     </nav>
   </div>
 </footer>
@@ -620,5 +621,6 @@
 </div>
 
 <script src="../script.js?v=8"></script>
+<script src="../einwilligung.js?v=1"></script>
 </body>
 </html>
